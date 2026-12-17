@@ -691,9 +691,9 @@ class CircuitBuilder:
                     circuit_input.cable.layer_metrics.pipe
                     and not circuit_input.cable.layer_metrics.pipe.trefoil_circuit_in_single_pipe
                 ):
-                    touching = "cables"
-                else:
                     touching = "pipes"
+                else:
+                    touching = "cables"
                 raise NotImplementedError(
                     f"Cable distance is not supported for circuit type {circuit_input.circuit_type}. If touching "
                     f"{touching} are desired, dist should be set to {None}."

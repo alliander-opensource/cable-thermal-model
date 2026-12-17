@@ -722,6 +722,32 @@ def test_non_trefoil_circuit_in_single_pipe_not_inmplemented_error():
         )
 
 
+@pytest.mark.parametrize(
+    "pipe, cable_class, touching",
+    [
+        (None, CableSoil, "cables"),
+        (PipeInputSchema(material=PipeMaterial.PE, fill_material=PipeFillMaterial.Air), CableSoil, "pipes"),
+        (
+            PipeInputSchema(
+                material=PipeMaterial.PE, fill_material=PipeFillMaterial.Air, trefoil_circuit_in_single_pipe=True
+            ),
+            CableTrefoilCircuitSinglePipeInSoil,
+            "cables",
+        ),
+    ],
+)
+def test_trefoil_with_dist_not_implemented_error(pipe: PipeInputSchema | None, cable_class: type, touching: str):
+    cable = CableBuilder.build_cable_from_cable_id(
+        cable_id="YMeKrvaslqwd 12/20kV 1x630 Alrm + as50",
+        pipe=pipe,
+        cable_class=cable_class,
+    )
+    with pytest.raises(NotImplementedError, match=f"If touching {touching} are desired"):
+        CircuitBuilder.from_cable(
+            CircuitFromCableInputSchema(circuit_type=CircuitType.Trefoil, circuit_name="c1", cable=cable, dist=0.5)
+        )
+
+
 def test_trefoil_circuit_in_single_pipe_initialization():
     cable = CableBuilder.build_cable_from_cable_id(
         cable_id="YMeKrvaslqwd 12/20kV 1x630 Alrm + as50",
