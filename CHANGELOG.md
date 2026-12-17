@@ -11,6 +11,29 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.4.0](https://github.com/alliander-opensource/cable-thermal-model/compare/v2.3.0...v2.4.0) (2026-12-17)
+
+
+### Features
+
+* allow specification of measured screen currents ([#196](https://github.com/alliander-opensource/cable-thermal-model/issues/196)) ([90d4f1d](https://github.com/alliander-opensource/cable-thermal-model/commit/90d4f1d8d882da53d38e8d0e4d44765c79f18ee8))
+
+
+### Dependencies
+
+* bump mkdocs-material from 9.8.0 to 9.8.1 ([#189](https://github.com/alliander-opensource/cable-thermal-model/issues/189)) ([91f744e](https://github.com/alliander-opensource/cable-thermal-model/commit/91f744e9785a4200624ca26e59c6d969e0080b2d))
+* bump mkdocstrings-python from 2.0.10 to 2.0.11 ([#201](https://github.com/alliander-opensource/cable-thermal-model/issues/201)) ([a736102](https://github.com/alliander-opensource/cable-thermal-model/commit/a7361024f5ba80cf387805444216b8989f9f20ca))
+* bump pandas from 3.1.0 to 3.1.1 ([#191](https://github.com/alliander-opensource/cable-thermal-model/issues/191)) ([65a1f34](https://github.com/alliander-opensource/cable-thermal-model/commit/65a1f34a4d44ea536894a85e2d09926e6ed079db))
+* bump pydantic from 2.14.2 to 2.14.3 ([#193](https://github.com/alliander-opensource/cable-thermal-model/issues/193)) ([4578b66](https://github.com/alliander-opensource/cable-thermal-model/commit/4578b665f7df3e75366978612134fcbaf2f75aeb))
+* bump pylint from 4.1.3 to 4.1.4 ([#204](https://github.com/alliander-opensource/cable-thermal-model/issues/204)) ([dd6ad66](https://github.com/alliander-opensource/cable-thermal-model/commit/dd6ad669caaec0ff3b85337e46f4b5cf4158413b))
+* bump ruff from 0.17.3 to 0.17.4 ([#192](https://github.com/alliander-opensource/cable-thermal-model/issues/192)) ([9c41be3](https://github.com/alliander-opensource/cable-thermal-model/commit/9c41be3b2161d08ad0de19dc04df9b0da13b374d))
+* bump tornado from 6.6 to 6.6.1 in the uv group across 1 directory ([#194](https://github.com/alliander-opensource/cable-thermal-model/issues/194)) ([3b8bc92](https://github.com/alliander-opensource/cable-thermal-model/commit/3b8bc92f204376f345a5827e59e537d952488420))
+
+
+### Miscellaneous Chores
+
+* fix release please workflow ([#210](https://github.com/alliander-opensource/cable-thermal-model/issues/210)) ([1c79fdc](https://github.com/alliander-opensource/cable-thermal-model/commit/1c79fdc15e19db1ff2732d44a223c13c263cdeab))
+
 ## [Unreleased]
 
 ### Added
